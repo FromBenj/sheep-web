@@ -2,4 +2,4 @@
 deployment:
   tasks:
     - export DEPLOYPATH=/home/tobe6661/sheep.eureka.wf/
-    - npm ci --include=dev && npm run build && /bin/cp -R dist/. "$DEPLOYPATH"
+    - npm ci --include=dev && npm run build && /bin/cp -R dist/. $DEPLOYPATH
