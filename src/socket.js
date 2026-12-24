@@ -1,6 +1,6 @@
 import { io } from "socket.io-client";
 
-const socket = io(import.meta.env.VITE_SOCKET_URL, {
+const socket = io("https://back.sheep.eureka.wf", {
     transports: ["websocket"],
 });
 
