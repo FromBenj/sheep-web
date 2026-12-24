@@ -1,0 +1,112 @@
+#login-title-container {
+  height: 200px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  #login-title {
+    text-align: center;
+    font-weight: 500;
+    background: rgba(255, 255, 255, 0.6784313725);
+    padding: 1rem;
+    border-radius: 0.5rem;
+    font-size: 1.8rem;
+  }
+}
+
+#user-form {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  flex: 0.8;
+
+  #login-name-container, #login-avatar-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem 0;
+
+    .login-input-title {
+      font-size: 1.6rem;
+      font-weight: 500;
+      padding: 0.5rem 0 1rem 0;
+      color: #3da5a5;
+    }
+  }
+
+  #user-name-input {
+    height: 2.5rem;
+    font-size: 1.5rem;
+    width: 12rem;
+    padding: 0.5rem 0 1rem 0;
+    border-radius: 10px;
+    border: solid #3da5a5;
+    scale: 1;
+    transition: all 0.2s;
+
+    &:hover, &:focus {
+      scale: 1.1;
+    }
+  }
+
+  #login-drop-container {
+    position: relative;
+    scale: 1;
+    transition: all 0.2s;
+
+    &:hover {
+      scale: 1.1;
+    }
+  }
+
+  #login-drop-avatar-icon {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    height: 56px;
+    pointer-events: none;
+  }
+
+  input[type="file"] {
+    width: 150px;
+    cursor: pointer;
+
+    &::file-selector-button {
+      width: 150px;
+      aspect-ratio: 1;
+      background-color: white;
+      border: 0;
+      border-radius: 20px;
+      color: white;
+      border: solid #3da5a5;
+    }
+  }
+
+  #login-submit-container {
+    padding-top: 1rem;
+
+    #login-submit-btn {
+      all: unset;
+      cursor: pointer;
+      background: #3da5a5;
+      border-radius: 50%;
+      border: solid white;
+      scale: 1;
+      transition: all 0.2s;
+
+
+      &:hover {
+        scale: 1.1;
+      }
+    }
+
+    #login-submit-icon {
+      height: 70px;
+      padding: 1rem;
+    }
+  }
+}

@@ -1,0 +1,21 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Node & Vite
+node_modules
+dist
+dist-ssr
+
+# Local
+*.local
+
+# Phpstorm
+.idea
+
+# Environment
+.env.production
+
+# Notes
+notes.md

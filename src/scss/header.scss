@@ -1,0 +1,84 @@
+@use "colors";
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 92px;
+  padding: 0 1rem;
+
+  #header-logo-btn {
+    all: unset;
+    cursor: pointer;
+    scale: 1;
+    transition: all 0.1s;
+
+    &:hover {
+      scale: 1.1;
+    }
+  }
+
+  #header-logo {
+    height: 40px;
+    aspect-ratio: 1;
+  }
+
+  #board-title {
+    font-weight: 500;
+    background: #ffffffad;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+
+    span {
+      font-weight: bold;
+      border-bottom: solid colors.$custom-pink;
+      color: colors.$custom-violet;
+    }
+  }
+}
+
+#board-error {
+  display: none;
+}
+
+#board-form {
+  height: 28px;
+  display: flex;
+}
+
+#board-input {
+  width: 0;
+  height: 40px;
+  font-size: 18px;
+  border-radius: 3px 0 0 3px;
+  border: none;
+  padding: 0;
+
+  &:focus {
+    outline: none;
+  }
+}
+
+#board-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background-color: colors.$custom-blue;
+  height: 40px;
+  width: 40px;
+
+  img {
+    height: 1rem;
+    aspect-ratio: 1;
+    scale: 1;
+    transition: all 0.1s;
+
+    &:hover {
+      scale: 1.15;
+    }
+  }
+}
