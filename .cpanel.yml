@@ -1,5 +1,6 @@
 ---
 deployment:
   tasks:
+    - export PATH=/opt/alt/alt-nodejs24/root/usr/bin:$PATH
     - export DEPLOYPATH=/home/tobe6661/sheep.eureka.wf/
     - npm ci --include=dev && npm run build && /bin/cp -R dist/. $DEPLOYPATH
